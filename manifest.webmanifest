@@ -1,0 +1,15 @@
+{
+  "name": "Temanii",
+  "short_name": "Temanii",
+  "description": "Ruang aman untuk tes, pencegahan, dan pengobatan HIV & IMS.",
+  "lang": "id",
+  "start_url": "klien.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F6F4EF",
+  "theme_color": "#F6F4EF",
+  "icons": [
+    { "src": "assets/img/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "assets/img/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

@@ -1,0 +1,5 @@
+qrcode-generator (c) Kazuhiko Arase — MIT License
+https://github.com/kazuhikoarase/qrcode-generator
+
+html5-qrcode (c) Minhaz — Apache License 2.0 (lihat LICENSE-html5-qrcode.txt)
+https://github.com/mebjas/html5-qrcode
